@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" fill="none">
+  <defs>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="960" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <linearGradient id="accentLineLight" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="55%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowBlueLight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 110) rotate(90) scale(140 240)">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGridLight" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#CBD5E1" opacity="0.75"/>
+    </pattern>
+    <clipPath id="cardClipLight">
+      <rect width="960" height="220" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClipLight)">
+    <rect width="960" height="220" fill="url(#bgLight)"/>
+    <rect width="960" height="220" fill="url(#dotGridLight)"/>
+    <rect width="960" height="220" fill="url(#glowBlueLight)"/>
+
+    <!-- Abstract network / agent topology on the right -->
+    <g opacity="0.92">
+      <path d="M620 155 L695 92 L790 64 L885 104" stroke="#0284C7" stroke-opacity="0.35" stroke-width="1.5"/>
+      <path d="M620 155 L725 162 L815 148 L885 104" stroke="#4F46E5" stroke-opacity="0.35" stroke-width="1.5"/>
+      <path d="M695 92 L725 162" stroke="#0284C7" stroke-opacity="0.25" stroke-width="1.2" stroke-dasharray="3 4"/>
+      <path d="M790 64 L815 148" stroke="#D97706" stroke-opacity="0.32" stroke-width="1.2" stroke-dasharray="3 4"/>
+      <path d="M695 92 L815 148" stroke="#64748B" stroke-opacity="0.2" stroke-width="1.2"/>
+
+      <!-- Rings -->
+      <circle cx="695" cy="92" r="16" stroke="#0284C7" stroke-opacity="0.28" stroke-width="1"/>
+      <circle cx="790" cy="64" r="12" stroke="#D97706" stroke-opacity="0.32" stroke-width="1"/>
+      <circle cx="815" cy="148" r="14" stroke="#4F46E5" stroke-opacity="0.28" stroke-width="1"/>
+
+      <!-- Nodes -->
+      <circle cx="620" cy="155" r="4" fill="#94A3B8"/>
+      <circle cx="725" cy="162" r="4.5" fill="#4F46E5"/>
+      <circle cx="885" cy="104" r="4.5" fill="#0284C7"/>
+
+      <circle cx="695" cy="92" r="6" fill="#0284C7">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="790" cy="64" r="5" fill="#D97706">
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="4.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="815" cy="148" r="5.5" fill="#4F46E5">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="3.9s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Subtle node labels -->
+      <text x="676" y="70" fill="#0369A1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" opacity="0.85">CLOUD</text>
+      <text x="774" y="46" fill="#B45309" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" opacity="0.85">AI AGENTS</text>
+      <text x="794" y="176" fill="#4338CA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" opacity="0.85">HOMELAB</text>
+    </g>
+
+    <!-- Left typography block -->
+    <g transform="translate(48, 40)">
+      <!-- Pill badge -->
+      <rect x="0" y="0" width="186" height="24" rx="12" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <circle cx="14" cy="12" r="3.5" fill="#0284C7"/>
+      <text x="26" y="16" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.8">AAI CHAMPION · MCT</text>
+
+      <!-- Name -->
+      <text x="0" y="74" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.6">Yuki Tanaka</text>
+      <text x="226" y="74" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="500">@mamezou</text>
+
+      <!-- Accent rule -->
+      <rect x="0" y="90" width="260" height="2.5" rx="1.25" fill="url(#accentLineLight)"/>
+
+      <!-- Tagline -->
+      <text x="0" y="120" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Cloud Instructor · AI Agent Tooling · Homelab IaC</text>
+
+      <!-- Meta -->
+      <text x="0" y="146" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Okayama, Japan  ·  AWS / Azure / GitHub  ·  Ansible / CDK</text>
+    </g>
+
+    <!-- Outer border -->
+    <rect x="0.5" y="0.5" width="959" height="219" rx="15.5" stroke="#D0D7DE" stroke-width="1"/>
+  </g>
+</svg>
