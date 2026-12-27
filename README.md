@@ -67,11 +67,10 @@
       <a href="https://github.com/mamezou/training-demos"><strong>training-demos</strong></a><br />
       AWS / Azure / GitHub 研修のデモ構成図・ハンズオン・配布資料まとめ
       <br /><br />
-      <a href="https://github.com/mamezou/gh900-handout"><strong>gh900-handout</strong></a> ·
-      <a href="https://github.com/mamezou/az900-handout"><strong>az900-handout</strong></a> ·
-      <a href="https://github.com/mamezou/tess-handout"><strong>tess-handout</strong></a> ·
-      <a href="https://github.com/mamezou/ms4018-handout"><strong>ms4018-handout</strong></a><br />
-      各コース受講者向けの演習日本語手順書・追加チャレンジ
+      <a href="https://github.com/mamezou/training-demos/tree/main/aws"><strong>AWS</strong></a>（Architecting / GenAI / Security） ·
+      <a href="https://github.com/mamezou/training-demos/tree/main/azure"><strong>Azure</strong></a>（AZ-104 / AZ-900 / SC-300 / AI-200 / MS-4018） ·
+      <a href="https://github.com/mamezou/training-demos/tree/main/github"><strong>GitHub</strong></a>（GH-900 / GH-300）<br />
+      旧 <code>*-handout</code> リポジトリ群もこちらへ統合済み
       <br /><br />
       <a href="https://github.com/mamezou?tab=repositories&q=skills-ja-&type=public"><strong>GitHub Skills 日本語版 (<code>skills-ja-*</code>)</strong></a><br />
       Copilot / CodeQL / Supply Chain / Codespaces 等の日本語演習群
@@ -85,9 +84,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,azure,github,ansible,docker,ts,py,bash,linux&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,azure,github,ansible,docker,ts,py,bash,linux&theme=light" />
-    <img alt="Tech Stack: AWS, Azure, GitHub, Ansible, Docker, TypeScript, Python, Bash, Linux" src="https://skillicons.dev/icons?i=aws,azure,github,ansible,docker,ts,py,bash,linux&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws%2Cazure%2Cgithub%2Cansible%2Cdocker%2Cts%2Cpy%2Cbash%2Clinux&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws%2Cazure%2Cgithub%2Cansible%2Cdocker%2Cts%2Cpy%2Cbash%2Clinux&theme=light" />
+    <img alt="Tech Stack: AWS, Azure, GitHub, Ansible, Docker, TypeScript, Python, Bash, Linux" src="https://skillicons.dev/icons?i=aws%2Cazure%2Cgithub%2Cansible%2Cdocker%2Cts%2Cpy%2Cbash%2Clinux&theme=dark" />
   </picture>
 </div>
 
